@@ -1,0 +1,31 @@
+.app-container{
+	text-align : Center;
+	font-family : Arial;
+}
+
+.title{
+	fontSize : 12px;
+	text-transform: uppercase;
+	color : red;
+}
+
+.employee-table{
+	margin : 20px;	
+	border-collapse : collapse;
+	margin : auto; 
+	width : 80%;
+}
+
+.employee-table tr,.employee-table td { 
+	border : 1px solid black;
+	fontSize : 6px;
+	padding : 6px;
+	
+}
+
+.employee-table th{
+	border : 1px solid black;
+	color : white;
+	background-color : green;
+	padding : 6px;
+}

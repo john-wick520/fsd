@@ -1,0 +1,31 @@
+$row-hover : violet;
+$btn-color : gray;
+
+.employee-table
+{
+	tr{
+
+		transition : background-color 0.3s ease;
+
+		&:hover
+		{
+			background-color : $row-hover
+		}
+	}
+}
+
+.btn
+{
+	margin : 8px;
+	padding : 4px;
+	border-radius : 10px;
+	backgroundColor : $btn-color;
+	cursor: pointer;
+  	transition: background-color 0.3s ease;
+
+
+	&:hover
+	{
+		background-color : darken($btn-color,10%);
+	}
+}
